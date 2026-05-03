@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background: #2d2f7f;
+  color: white;
+  padding: 20px;
+}
+
+
+#tree-container {
+  height: 500px;
+  background: #bdb9a5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+
+#tree-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+
+.controls {
+  background: #6b2c2c;
+  padding: 20px;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 25px;
+  border-radius: 20px;
+  border: none;
+  background: #ddd;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.node {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0;
+  border-radius: 50%;
+  background: #4CAF50;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  font-weight: bold;
+  font-size: 11px;
+  transition: all 0.3s ease;
+}
+
+
+.front {
+  background: orange;
+}
+
+
+.line {
+  position: absolute;
+  background: black;
+  height: 2px;
+  transform-origin: left;
+  border-radius: 2px;
+  opacity: 0.5;
+}

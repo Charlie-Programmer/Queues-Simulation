@@ -1,27 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Queue Simulation</title>
-  <link rel="stylesheet" href="Queues.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queues Simulation</title>
+    <link rel="stylesheet" href="Queues.css">
+
+    <script src="Queues.js" defer></script>
 </head>
 <body>
 
-<header>
-  <h1>QUEUES SIMULATION</h1>
-  <p>GROUP 7</p>
-</header>
+    <div class="header">
+        <h1>QUEUES SIMULATION</h1>
+        <p>GROUP 7</p>
+    </div>
 
-<div id="tree-container">
-  <div id="tree-inner"></div>
-</div>
+    <div class="main">
+       <div class="counter-box">COUNTER</div>
+        <div class="queue-container" id="queue"></div>
+    </div>
 
-<div class="controls">
-  <button onclick="enqueue()">ENQUEUE</button>
-  <button onclick="dequeue()">DEQUEUE</button>
-  <button onclick="peek()">PEEK</button>
-</div>
+    <div class="footer">
+        <button id="enqueueBtn">ENQUEUE</button>
+        <button id="dequeueBtn">DEQUEUE</button>
+        <button id="peekBtn">PEEK</button>
+    </div>
 
-<script src="Queues.js"></script>
 </body>
 </html>
